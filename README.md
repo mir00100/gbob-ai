@@ -17,3 +17,4 @@ This is a UI starter, not a production automation service or real wallet. It doe
 
 ## Deploy
 Upload `index.html` to a new GitHub repository and connect that repository to Cloudflare Pages (or a static hosting service). Keep this project separate from existing AutoDrop AI and NexaFBA AI repositories.
+GBOB AI Worker upgrade
