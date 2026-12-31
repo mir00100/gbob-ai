@@ -8,7 +8,7 @@ export default {
         const prompt = String(body.prompt || "").trim();
         if (!prompt) return Response.json({error:"Please enter a prompt."},{status:400});
         if (prompt.length > 6000) return Response.json({error:"Prompt is too long."},{status:400});
-        const result = await env.AI.run("@cf/meta/llama-3.1-8b-instruct", {
+        const result = await env.AI.run("@cf/google/gemma-4-26b-a4b-it", {
           messages: [
             {role:"system",content:"You are GBOB AI, an assistant for a guest blogging outreach business. Advise on guest-post opportunities, SEO considerations, client communication, pricing, and workflow. Never pretend to have checked live traffic, domain authority, or website metrics unless supplied. Do not send email, accept orders, or move money; human approval is required."},
             {role:"user",content:prompt}
